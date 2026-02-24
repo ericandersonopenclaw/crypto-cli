@@ -1,0 +1,1 @@
+{"name": "crypto-cli", "version": "0.1.0", "description": "CLI for crypto prices", "bin": {"crypto": "./crypto.js"}, "main": "crypto.js", "scripts": {"start": "node crypto.js"}, "keywords": ["crypto", "bitcoin", "price", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
